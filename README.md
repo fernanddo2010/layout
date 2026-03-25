@@ -2,14 +2,3 @@
 mkdir pages 
 ls
 https://tailwindcss.com/
-    &lt;footer class="bg-slate-100 border-t border-slate-200 py-6 mt-auto"&gt;
-
-      &lt;div class="container mx-auto px-6 text-center text-slate-600 text-sm"&gt;
-
-        &lt;p&gt;&copy; 2026 MeuApp - Todos os direitos reservados.&lt;/p&gt;
-
-      &lt;/div&gt;
-
-    &lt;/footer&gt;
-
-  \`

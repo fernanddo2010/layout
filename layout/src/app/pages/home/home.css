@@ -1,0 +1,76 @@
+/* Estrutura principal */
+main {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #f8fafc;
+    padding: 40px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Cabeçalho */
+header {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+header h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #475569;
+}
+
+/* Grid de cards */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Responsivo */
+@media (min-width: 600px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Card */
+article {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* Hover efeito */
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Título */
+article h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+/* Descrição */
+article p {
+    font-size: 14px;
+    color: #64748b;
+}
